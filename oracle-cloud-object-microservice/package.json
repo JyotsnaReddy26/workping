@@ -30,7 +30,7 @@
   },
   "homepage": "https://github.com/nikhilcharan-dev/oracle-cloud-express#readme",
   "devDependencies": {
-    "@eslint/js": "^9.0.0",
+    "@eslint/js": "^10.0.1",
     "@jest/globals": "^29.7.0",
     "cross-env": "^7.0.3",
     "eslint": "^9.0.0",

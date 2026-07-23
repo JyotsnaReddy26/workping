@@ -21,7 +21,7 @@
     "@mediapipe/face_detection": "^0.4.1646425229",
     "@syncfusion/ej2-base": "^32.1.24",
     "@syncfusion/ej2-react-dropdowns": "^32.1.25",
-    "@syncfusion/ej2-react-grids": "^32.1.25",
+    "@syncfusion/ej2-react-grids": "^34.1.31",
     "@syncfusion/ej2-react-inputs": "^32.1.24",
     "@tanstack/react-table": "^8.17.3",
     "apexcharts": "3.41.0",
